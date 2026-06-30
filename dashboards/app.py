@@ -34,7 +34,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-df = pd.read_csv("data/cleaned/online_retail_eda_ready_big.csv")
+df = pd.read_csv("E:/RetailPulse_Project/data/cleaned/online_retail_eda_ready_big.csv")
 
 df["InvoiceDate"] = pd.to_datetime(df["InvoiceDate"])
 df["YearMonth"] = df["InvoiceDate"].dt.to_period("M").astype(str)

@@ -1,6 +1,20 @@
+# RetailPulse Project — dependencies
+
+# Core data stack
 pandas
 numpy
+
+# Machine learning / clustering
+scikit-learn
+
+# Dashboard
+streamlit
+plotly
+
+# Visualisation
 matplotlib
 seaborn
-scikit-learn
-streamlit
+
+# Reporting & export
+openpyxl
+xlsxwriter
